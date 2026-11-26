@@ -17,10 +17,10 @@ Acreditamos que uma boa alimentação é um dos primeiros passos para uma vida m
 https://canva.link/wj86jrsbnfpmf98
 ## NOSSA MARCA DE ROUPA:
 https://canva.link/nutriway
-———————————————————————————————————————————
+———————————————————————————————————————————-------
 ## NOSSO DOCUMENTO REALIZADO DO NUTRIWAY:
 https://docs.google.com/document/d/1wcL8svC31pfKsJ9okWamS0c-FbdupUFp/edit?usp=drivesdk&ouid=114064379006595089784&rtpof=true&sd=true
 
-———————————————————————————————————————————
+———————————————————————————————————————————-------
 ## NOSSO FIGMA:
 https://www.figma.com/design/bkD0mjvfT2pHv31tMikMog/Sem-t%C3%ADtulo?node-id=0-1&t=Mrv8foPSesoNEfpu-1
