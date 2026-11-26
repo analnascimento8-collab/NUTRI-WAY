@@ -1,0 +1,519 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NutriWay | Vida Saudável</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="page">
+
+    <!-- CABEÇALHO -->
+
+    <header class="header">
+
+      
+<a href="#inicio" class="brand">
+    <img src="img/logo.png" alt="Logo NutriWay">
+</a>
+
+        <button class="menu-button" id="menuButton">☰</button>
+
+        <nav class="navigation" id="navigation">
+
+            <a href="#inicio">Início</a>
+            <a href="#receitas">Receitas</a>
+            <a href="#metas">Metas</a>
+            <a href="#evolucao">Evolução</a>
+            <a href="#sobre">Sobre</a>
+
+            <a class="login-button" href="#entrar">
+                Entrar
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- APRESENTAÇÃO -->
+
+    <section class="hero" id="inicio">
+
+        <div class="hero-copy">
+
+            <h1>
+                Seu caminho<br>
+                para uma vida<br>
+                <span>mais saudável.</span>
+            </h1>
+
+            <p>
+                Receitas, acompanhamento e<br>
+                muito mais em um só lugar.
+            </p>
+
+            <a class="start-button" href="#receitas">
+                ↪ Comece Agora
+            </a>
+
+        </div>
+
+
+        <!-- FOTO PRINCIPAL -->
+
+        <div class="hero-art">
+
+            <div class="green-blob"></div>
+
+            <img
+                class="food-image"
+                src="img/prato.png"
+                alt="Prato saudável"
+            >
+
+            <img
+                class="leaf leaf-one"
+                src="img/folha1.png"
+                alt=""
+            >
+
+            <img
+                class="leaf leaf-two"
+                src="img/folha2.png"
+                alt=""
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- FUNCIONALIDADES -->
+
+    <section class="features" id="funcionalidades">
+
+        <a class="feature-card" href="#receitas">
+
+            <img src="img/d92afb89-b7ed-4c11-a144-775903b11df1.png" alt="">
+
+            <span>
+                Receitas<br>
+                Saudáveis
+            </span>
+
+        </a>
+
+
+        <a class="feature-card" href="#agua">
+
+            <img src="img/be9fcd2d-4ad9-48d4-b84e-73f0935578fd.png" alt="">
+
+            <span>
+                Controle de<br>
+                água
+            </span>
+
+        </a>
+
+
+        <a class="feature-card" href="#evolucao">
+
+            <img src="img/bbccba08-a5ed-4a15-b13a-03fe65ce367a.png" alt="">
+
+            <span>
+                Acompanhe<br>
+                seu progresso
+            </span>
+
+        </a>
+
+
+        <a class="feature-card" href="#metas">
+
+            <img src="img/c5cef1d6-d382-4b32-9845-c3ce23182346.png" alt="">
+
+            <span>
+                Defina suas<br>
+                metas
+            </span>
+
+        </a>
+
+    </section>
+
+<!-- SEGUNDA PÁGINA: RECEITAS -->
+
+<section class="recipes-section" id="receitas">
+
+    <div class="recipes-header">
+
+        <span class="section-label">NUTRIWAY • ALIMENTAÇÃO SAUDÁVEL</span>
+
+        <h2>Receitas Saudáveis</h2>
+
+        <p>
+            Encontre receitas deliciosas e nutritivas
+            para todas as ocasiões.
+        </p>
+
+    </div>
+
+
+    <!-- PESQUISA -->
+
+    <div class="recipe-search">
+
+        <span>⌕</span>
+
+        <input
+            type="text"
+            id="recipeSearch"
+            placeholder="Buscar receitas..."
+        >
+
+    </div>
+
+
+    <!-- CATEGORIAS -->
+
+    <div class="recipe-categories">
+
+        <button class="category active" data-category="todos">
+            Todas
+        </button>
+
+        <button class="category" data-category="cafe">
+            Café da manhã
+        </button>
+
+        <button class="category" data-category="almoco">
+            Almoço
+        </button>
+
+        <button class="category" data-category="lanches">
+            Lanches
+        </button>
+
+        <button class="category" data-category="doces">
+            Doces Fit
+        </button>
+
+        <button class="category" data-category="sucos">
+            Sucos
+        </button>
+
+    </div>
+
+
+    <!-- CARDS DE RECEITAS -->
+
+    <div class="recipes-grid" id="recipesGrid">
+
+
+        <!-- RECEITA 1 -->
+
+        <article class="recipe-card" data-category="cafe"
+            data-name="panqueca de aveia">
+
+            <img
+                src="img/panqueca.jpg"
+                alt="Panqueca de aveia com frutas"
+            >
+
+            <div class="recipe-info">
+
+                <h3>Panqueca de Aveia</h3>
+
+                <p>Uma opção deliciosa para começar o dia.</p>
+
+                <div class="recipe-details">
+                    <span>◷ 15 min</span>
+                    <span>● Fácil</span>
+                </div>
+
+                <button class="recipe-button"
+                    onclick="showRecipe('panqueca')">
+                    Ver receita →
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- RECEITA 2 -->
+
+        <article class="recipe-card" data-category="lanches"
+            data-name="smoothie de morango">
+
+            <img
+                src="img/smoothie.webp"
+                alt="Smoothie de morango"
+            >
+
+            <div class="recipe-info">
+
+                <h3>Smoothie de Morango</h3>
+
+                <p>Uma bebida refrescante e nutritiva.</p>
+
+                <div class="recipe-details">
+                    <span>◷ 12 min</span>
+                    <span>● Fácil</span>
+                </div>
+
+                <button class="recipe-button"
+                    onclick="showRecipe('smoothie')">
+                    Ver receita →
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- RECEITA 3 -->
+
+        <article class="recipe-card" data-category="cafe"
+            data-name="iogurte com frutas">
+
+            <img
+                src="img/iogurte.jpg"
+                alt="Iogurte com frutas e granola"
+            >
+
+            <div class="recipe-info">
+
+                <h3>Iogurte com Frutas</h3>
+
+                <p>Uma combinação leve para sua rotina.</p>
+
+                <div class="recipe-details">
+                    <span>◷ 5 min</span>
+                    <span>● Fácil</span>
+                </div>
+
+                <button class="recipe-button"
+                    onclick="showRecipe('iogurte')">
+                    Ver receita →
+                </button>
+
+            </div>
+
+        </article>
+
+<!-- ALMOÇO -->
+
+<article class="recipe-card" data-category="almoco"
+data-name="salada proteica">
+
+    <img src="img/salada.png" alt="Salada Proteica">
+
+    <div class="recipe-info">
+        <h3>Salada Proteica</h3>
+        <p>Uma refeição leve e cheia de nutrientes.</p>
+
+        <div class="recipe-details">
+            <span>◷ 20 min</span>
+            <span>● Fácil</span>
+        </div>
+
+        <button class="recipe-button"
+        onclick="showRecipe('salada')">Ver receita →</button>
+    </div>
+</article>
+
+
+<article class="recipe-card" data-category="almoco"
+data-name="frango grelhado">
+
+    <img src="img/frango-grelhado-com-legumes.jpg" alt="Frango Grelhado">
+
+    <div class="recipe-info">
+        <h3>Frango Grelhado</h3>
+        <p>Uma opção saborosa para o almoço.</p>
+
+        <div class="recipe-details">
+            <span>◷ 30 min</span>
+            <span>● Fácil</span>
+        </div>
+
+        <button class="recipe-button"
+        onclick="showRecipe('frango')">Ver receita →</button>
+    </div>
+</article>
+
+
+<article class="recipe-card" data-category="almoco"
+data-name="bowl de frango">
+
+    <img src="img/bowl.jpeg" alt="Bowl de Frango">
+
+    <div class="recipe-info">
+        <h3>Bowl de Frango</h3>
+        <p>Uma combinação completa e nutritiva.</p>
+
+        <div class="recipe-details">
+            <span>◷ 25 min</span>
+            <span>● Fácil</span>
+        </div>
+
+        <button class="recipe-button"
+        onclick="showRecipe('bowl')">Ver receita →</button>
+    </div>
+</article>
+
+
+<!-- LANCHES -->
+
+<article class="recipe-card" data-category="lanches"
+data-name="tapioca recheada">
+
+    <img src="img/tapioca.png" alt="Tapioca Recheada">
+
+    <div class="recipe-info">
+        <h3>Tapioca Recheada</h3>
+        <p>Prática e deliciosa para qualquer momento.</p>
+
+        <div class="recipe-details">
+            <span>◷ 10 min</span>
+            <span>● Fácil</span>
+        </div>
+
+        <button class="recipe-button"
+        onclick="showRecipe('tapioca')">Ver receita →</button>
+    </div>
+</article>
+
+
+<article class="recipe-card" data-category="lanches"
+data-name="sanduiche natural">
+
+    <img src="img/sandu.png" alt="Sanduíche Natural">
+
+    <div class="recipe-info">
+        <h3>Sanduíche Natural</h3>
+        <p>Uma opção leve e fácil de preparar.</p>
+
+        <div class="recipe-details">
+            <span>◷ 10 min</span>
+            <span>● Fácil</span>
+        </div>
+
+        <button class="recipe-button"
+        onclick="showRecipe('sanduiche')">Ver receita →</button>
+    </div>
+</article>
+
+
+<!-- DOCES FIT -->
+
+<article class="recipe-card" data-category="doces"
+data-name="brigadeiro fit">
+
+    <img src="img/bri.png" alt="Brigadeiro Fit">
+
+    <div class="recipe-info">
+        <h3>Brigadeiro Fit</h3>
+        <p>Uma versão diferente do doce tradicional.</p>
+
+        <div class="recipe-details">
+            <span>◷ 15 min</span>
+            <span>● Fácil</span>
+        </div>
+
+        <button class="recipe-button"
+        onclick="showRecipe('brigadeiro')">Ver receita →</button>
+    </div>
+</article>
+
+
+<article class="recipe-card" data-category="doces"
+data-name="brownie fit">
+
+    <img src="img/brow.png" alt="Brownie Fit">
+
+    <div class="recipe-info">
+        <h3>Brownie Fit</h3>
+        <p>Uma sobremesa de chocolate deliciosa.</p>
+
+        <div class="recipe-details">
+            <span>◷ 25 min</span>
+            <span>● Médio</span>
+        </div>
+
+        <button class="recipe-button"
+        onclick="showRecipe('brownie')">Ver receita →</button>
+    </div>
+</article>
+
+
+<!-- SUCOS -->
+
+<article class="recipe-card" data-category="sucos"
+data-name="suco verde">
+
+    <img src="img/verde.jpg" alt="Suco Verde">
+
+    <div class="recipe-info">
+        <h3>Suco Verde</h3>
+        <p>Uma bebida refrescante com frutas e vegetais.</p>
+
+        <div class="recipe-details">
+            <span>◷ 5 min</span>
+            <span>● Fácil</span>
+        </div>
+
+        <button class="recipe-button"
+        onclick="showRecipe('verde')">Ver receita →</button>
+    </div>
+</article>
+
+
+<article class="recipe-card" data-category="sucos"
+data-name="suco de melancia">
+
+    <img src="img/melan.png
+    " alt="Suco de Melancia">
+
+    <div class="recipe-info">
+        <h3>Suco de Melancia</h3>
+        <p>Leve, saboroso e refrescante.</p>
+
+        <div class="recipe-details">
+            <span>◷ 5 min</span>
+            <span>● Fácil</span>
+        </div>
+
+        <button class="recipe-button"
+        onclick="showRecipe('melancia')">Ver receita →</button>
+    </div>
+</article>
+
+    </div>
+
+    <p id="noRecipes" class="no-recipes" hidden>
+        Nenhuma receita encontrada.
+    </p>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
