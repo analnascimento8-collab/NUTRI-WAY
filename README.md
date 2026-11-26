@@ -12,3 +12,15 @@ Acreditamos que uma boa alimentação é um dos primeiros passos para uma vida m
 
 ## Nutriway: seu caminho para uma vida mais saudável! 🌱
 ——————————————————————————————————————————————————
+- CANVA
+## NOSSO SLIDE DA APRESENTAÇÃO:
+https://canva.link/wj86jrsbnfpmf98
+## NOSSA MARCA DE ROUPA:
+https://canva.link/nutriway
+———————————————————————————————————————————
+## NOSSO DOCUMENTO REALIZADO DO NUTRIWAY:
+
+
+———————————————————————————————————————————
+## NOSSO FIGMA:
+https://www.figma.com/design/bkD0mjvfT2pHv31tMikMog/Sem-t%C3%ADtulo?node-id=0-1&t=Mrv8foPSesoNEfpu-1
