@@ -19,7 +19,7 @@ https://canva.link/wj86jrsbnfpmf98
 https://canva.link/nutriway
 ———————————————————————————————————————————
 ## NOSSO DOCUMENTO REALIZADO DO NUTRIWAY:
-
+https://docs.google.com/document/d/1wcL8svC31pfKsJ9okWamS0c-FbdupUFp/edit?usp=drivesdk&ouid=114064379006595089784&rtpof=true&sd=true
 
 ———————————————————————————————————————————
 ## NOSSO FIGMA:
